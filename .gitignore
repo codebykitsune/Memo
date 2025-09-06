@@ -1,0 +1,13 @@
+# 依存関係
+node_modules
+
+# ビルド成果物
+out
+make
+memo-darwin-x64
+
+# 環境変数ファイル
+.env
+
+# エディタ設定
+.vscode
